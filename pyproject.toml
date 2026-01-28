@@ -1,5 +1,5 @@
 [project]
-name = "libvirt-mcp"
+name = "iflow-mcp_matiasvara-libvirt-mcp"
 version = "0.1.0"
 description = "MCP server for Libvirt"
 readme = "README.md"
@@ -8,3 +8,6 @@ dependencies = [
     "libvirt-python>=11.3.0",
     "mcp[cli]>=1.7.1",
 ]
+
+[project.scripts]
+libvirt-mcp = "server:main"
